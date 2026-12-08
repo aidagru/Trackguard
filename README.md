@@ -23,7 +23,7 @@ Click **Load Sample Demo** in Stage 01 to load three fictional works (Midnight N
 - 129 CISAC active societies in the PRO dropdowns (plus GMR and NS), 21 territories.
 - Dark mode by default with a Light Mode toggle.
 - A USB flash drive mascot with a live summary of your catalog.
-- Embedded fonts: SaH1Outline (title), Dominik (paragraphs), Link Magic (data readouts).
+- Embedded fonts: Dominik (title and paragraphs), Link Magic (data readouts). SaH1Outline is still embedded but no longer used for the title.
 - Platform and registry logos recolored to the site pink (#CE2E94).
 
 ## Files in this package
